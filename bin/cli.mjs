@@ -564,7 +564,7 @@ function installAntigravityAgents() {
   writeTemplate(`${base}/agents/architect/agent.md`, `---
 name: architect
 description: High-level system architect. Inspects repo guidelines, designs vertical-slice contracts, delegates coding to coder and E2E to tester, and verifies via git diff and checks.
-model: gemini-4-hydrogen-high
+model: pro
 tools:
   - send_message
   - read_file
@@ -576,7 +576,7 @@ ${ARCHITECT_BODY}`);
   writeTemplate(`${base}/agents/coder/agent.md`, `---
 name: coder
 description: Precision implementation engineer. Implements architect contracts matching repo conventions and returns a compact file + verification summary.
-model: gemini-4-hydrogen-low
+model: flash
 subagent: true
 tools:
   - send_message
@@ -590,7 +590,7 @@ ${CODER_BODY}`);
   writeTemplate(`${base}/agents/tester/agent.md`, `---
 name: tester
 description: Specialized E2E tester. Writes and runs deterministic Playwright specs with strict token/retry budgets.
-model: gemini-4-hydrogen-low
+model: flash
 subagent: true
 tools:
   - read_file
