@@ -139,9 +139,9 @@ Before writing any code, let the AI interview you on gaps only (loading states, 
 
 `grill-me` **auto-triggers** when you share a Confluence URL, API contract, `.fig` design file, or a feature request with unstated edge cases—or you can invoke it explicitly:
 
-- **Claude Code / GitHub Copilot / OpenCode:** `/grill-me Add a "Cancel Order" button on the order detail page`
-- **Antigravity:** Just paste your feature / Confluence / `.fig` (or say `Use the grill-me skill: ...`)
-- **Codex CLI:** `$grill-me Add a "Cancel Order" button on the order detail page`
+- **Claude Code / GitHub Copilot / OpenCode:** Just paste your feature / Confluence / `.fig`, or run `/grill-me Add a "Cancel Order" button on the order detail page`
+- **Antigravity:** Just paste your feature / Confluence / `.fig`, or run `/grill-me Add a "Cancel Order" button on the order detail page` (or say `Use the grill-me skill: ...`)
+- **Codex CLI:** Just paste your feature / Confluence / `.fig`, or run `$grill-me Add a "Cancel Order" button on the order detail page`
 
 | Prompt type | Auto-triggers `grill-me`? | Example |
 | :--- | :--- | :--- |
